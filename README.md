@@ -14,6 +14,8 @@ My focus is making data pipelines and backend services understandable, repeatabl
 | **[Mini Redis in Go](https://github.com/cvrs3d/mini-redis-go)** | A Redis-inspired TCP server: RESP parsing, concurrent clients, a synchronized in-memory store, key expiration, connection shutdown, and unit/integration tests. |
 | **[Python HTTP Server](https://github.com/cvrs3d/webserver)** | A small HTTP server built with sockets and threads: request framing, JSON endpoints, shared-state locking, and TCP/concurrency tests. |
 | **[Telegram bot CoachFlow](https://github.com/cvrs3d/CoachFlow)** | A telegram bot aimed to help coaches and their clients managing workouts more easily. |
+| **[Mini-container-go](https://github.com/cvrs3d/mini-container-go)** | A small project focused on understanding linux containers by building a simple one in Go |
+
 
 These are learning projects with explicit implementation limits. Their READMEs describe what is implemented, how to run it, and the tradeoffs involved.
 
